@@ -1,0 +1,6 @@
+{"status": "registered"}
+{"status": "registered"}
+{"status": "enrolled"}
+{"status": "waitlisted", "position": 1}
+{"status": "dropped", "promoted": ["ben"]}
+{"capacity": 1, "enrolled": ["ben"], "waitlist": [], "eligibility": {"ada": true, "ben": true}}

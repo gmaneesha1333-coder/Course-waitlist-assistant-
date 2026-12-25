@@ -1,0 +1,6 @@
+{"action":"add_learner","learner":"ada","eligible":true}
+{"action":"add_learner","learner":"ben","eligible":true}
+{"action":"enroll","learner":"ada"}
+{"action":"enroll","learner":"ben"}
+{"action":"drop","learner":"ada"}
+{"action":"status"}
